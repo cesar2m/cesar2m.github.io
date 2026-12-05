@@ -27,8 +27,8 @@ Este entorno se apoya en arquitecturas robustas y desarrollo enfocado en rendimi
 
 ## 📬 Enlaces
 
-- 🤖 **Bot:** https://t.me/MCAndCore_Bot
-- 💬 **Soporte:** https://t.me/mc_core_support
+- 🤖 **Bot:** [MC & Core en Telegram](https://t.me/MCAndCore_Bot)
+- 💬 **Soporte:** [Soporte en Telegram](https://t.me/mc_core_support)
 
 <div align="center">
   <sub>Construido con código limpio, arquitectura sólida y software de código abierto.</sub>
